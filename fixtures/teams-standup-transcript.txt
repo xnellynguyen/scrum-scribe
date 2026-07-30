@@ -1,0 +1,53 @@
+Scrum Scribe Daily Stand-up
+Wednesday, July 29, 2026  9:00 AM
+
+Jordan (Scrum Master)  0:00
+Good morning, Priya and Dev. Let's start stand-up. Please give your updates. And a reminder: keep your Jira stories current as you work so the board reflects what the team is actually doing.
+
+Jordan (Scrum Master)  0:12
+Priya, can you give your update first?
+
+Priya  0:16
+CMT-2 is complete. It was merged yesterday and QA signed off.
+
+Jordan (Scrum Master)  0:28
+Great. Priya, please update CMT-2 to Done. Since QA has signed off, make sure the story reflects that—but no separate comment is needed.
+
+Jordan (Scrum Master)  0:38
+Dev, what is your update?
+
+Dev  0:42
+I'm still on CMT-3. It needs a load test before it can merge.
+
+Jordan (Scrum Master)  0:56
+Thanks, Dev. Please update CMT-3 to In Progress, set it to five story points, and add a short note that it needs a load test before merging.
+
+Priya  1:10
+CMT-4 is blocked until CMT-5 lands. I can't move forward until that dependency is complete.
+
+Jordan (Scrum Master)  1:22
+Priya, please update CMT-4 to Blocked and note that it depends on CMT-5. Move it to Sprint 2 and set the team to Platform while it is waiting.
+
+Dev  1:38
+Number 5 is ready for validation.
+
+Jordan (Scrum Master)  1:48
+Dev, please update CMT-5 to UAT so it is ready for validation. Priya, when you update CMT-3, move it under the Release Readiness epic as well.
+
+Priya  2:02
+CMT-7 is ready to start. And number 8 needs a quick estimate before the next planning session.
+
+Jordan (Scrum Master)  2:12
+Priya, please move 7 to In Progress and set it to the Platform team. Dev, please add three story points to 8 and move it under the Scrum Scribe Automation epic.
+
+Priya  2:24
+The onboarding documentation is out of date, and the checkout test is still flaky. Neither has a ticket yet.
+
+Dev  2:36
+Can someone investigate why the deploy pipeline failed overnight?
+
+Jordan (Scrum Master)  2:48
+Let's capture those three items for follow-up. They do not have Jira ticket keys yet, so we need to decide whether to create stories before changing the board. Priya and Dev, please review the updates we discussed before applying them.
+
+Priya  3:00
+That is everything from me. Thanks, everyone.

@@ -1,0 +1,8 @@
+{
+  "name": "scrum-scribe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Human-approved Jira updates from stand-up transcripts.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
